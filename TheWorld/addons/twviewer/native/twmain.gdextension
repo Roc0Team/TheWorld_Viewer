@@ -20,8 +20,9 @@ windows.debug.x86_64 = "res://addons/twviewer/native/TheWorld_GDN_Viewer_d.dll"
 windows.x86_64 = "res://addons/twviewer/native/TheWorld_GDN_Viewer.dll"
 #windows.x86_64 = "res://Export/TheWorld_GDN_Viewer.dll"
 
-#linux.debug.x86_64 = "res://bin/libgdexample.linux.template_debug.x86_64.so"
-#linux.release.x86_64 = "res://bin/libgdexample.linux.template_release.x86_64.so"
+linux.debug.x86_64 = "res://addons/twviewer/native/TheWorld_GDN_Viewer_d.so"
+linux.release.x86_64 = "res://addons/twviewer/native/TheWorld_GDN_Viewer.so"
+
 #linux.debug.arm64 = "res://bin/libgdexample.linux.template_debug.arm64.so"
 #linux.release.arm64 = "res://bin/libgdexample.linux.template_release.arm64.so"
 #linux.debug.rv64 = "res://bin/libgdexample.linux.template_debug.rv64.so"
@@ -61,6 +62,15 @@ windows.release = {
     "res://addons/twviewer/native/TheWorld_MapManager.json" : "",
 	"res://addons/twviewer/native/Export/TheWorld_GDN_Viewer.json" : ""
 }
-#linux.debug = {"res://bin/libdependency.linux.template_debug.x86_64.so" : "", "res://bin/libdependency.linux.template_debug.arm64.so" : "", "res://bin/libdependency.linux.template_debug.rv64.so" : ""}
-#linux.release = {"res://bin/libdependency.linux.template_release.x86_64.so" : "", "res://bin/libdependency.linux.template_release.arm64.so" : "", "res://bin/libdependency.linux.template_release.rv64.so" : ""}
-
+linux.debug.x86_64 = {
+    "res://addons/twviewer/native/TheWorld_MapManager_d.so" : "",
+    "res://addons/twviewer/native/TheWorld_Utils_d.so" : "",
+    "res://addons/twviewer/native/TheWorld_MapManager.json" : "",
+    "res://addons/twviewer/native/TheWorld_GDN_Viewer.json" : ""
+}
+linux.release.x86_64 = {
+    "res://addons/twviewer/native/TheWorld_MapManager.so" : "",
+    "res://addons/twviewer/native/TheWorld_Utils.so" : "",
+    "res://addons/twviewer/native/TheWorld_MapManager.json" : "",
+    "res://addons/twviewer/native/TheWorld_GDN_Viewer.json" : ""
+}

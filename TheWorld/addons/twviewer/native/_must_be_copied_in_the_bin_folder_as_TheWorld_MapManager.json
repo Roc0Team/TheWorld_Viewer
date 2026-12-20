@@ -1,0 +1,4 @@
+{
+	"DataPathWin" : "D:\\TheWorld\\TerrainTechDemo\\TheWorld_MapManager\\Data",
+	"DataPathLinux" : "$HOME/Devel/TerrainTechDemo/TheWorld_MapManager/Data"
+}
