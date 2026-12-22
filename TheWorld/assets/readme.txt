@@ -1,1 +1,0 @@
-Copiare la cartella "textures"

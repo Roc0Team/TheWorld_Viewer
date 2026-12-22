@@ -17,5 +17,4 @@ export_presets.cfg
 .mono/
 data_*/
 
-/TheWorld/assets/textures/*
 /TheWorld/assets/test/*
